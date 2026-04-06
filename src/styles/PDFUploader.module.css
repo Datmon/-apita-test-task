@@ -1,0 +1,231 @@
+.uploader {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1rem 0;
+  min-height: 100%;
+}
+
+.uploadCard {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 600px;
+}
+
+.uploadCard h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.description {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.dropZone {
+  border: 3px dashed #667eea;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #f8f9ff;
+  margin-bottom: 1.5rem;
+}
+
+.dropZone.dragging {
+  background-color: #e8eaff;
+  border-color: #764ba2;
+  transform: scale(1.02);
+}
+
+.dropZoneContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.uploadIcon {
+  width: 60px;
+  height: 60px;
+  color: #667eea;
+  stroke-width: 1.5;
+}
+
+.dropText {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.orText {
+  color: #999;
+  font-size: 0.95rem;
+  margin: 0.5rem 0;
+}
+
+.fileInputLabel {
+  background-color: #667eea;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.fileInputLabel:hover {
+  background-color: #5568d3;
+}
+
+.fileInputLabel:active {
+  transform: scale(0.98);
+}
+
+.fileInput {
+  display: none;
+}
+
+.selectedFile {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 500;
+  border-left: 4px solid #4caf50;
+}
+
+.uploadingStatus {
+  background-color: #e3f2fd;
+  color: #1565c0;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border-left: 4px solid #2196f3;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(102, 126, 234, 0.3);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.errorMessage {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 500;
+  border-left: 4px solid #f44336;
+}
+
+.fileInfo {
+  background-color: #f5f5f5;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.fileInfo p {
+  margin: 0.25rem 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .uploader {
+    padding: 0;
+  }
+
+  .uploadCard {
+    padding: 1.5rem;
+    border-radius: 0;
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .uploadCard h2 {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .dropZone {
+    padding: 2rem 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .uploadIcon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .dropText {
+    font-size: 1rem;
+  }
+
+  .fileInputLabel {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .uploadCard {
+    padding: 1rem;
+  }
+
+  .uploadCard h2 {
+    font-size: 1.25rem;
+  }
+
+  .dropZone {
+    padding: 1.5rem 1rem;
+  }
+
+  .uploadIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .dropText {
+    font-size: 0.9rem;
+  }
+
+  .fileInputLabel {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .fileInfo {
+    font-size: 0.85rem;
+  }
+}
